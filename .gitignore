@@ -1,0 +1,54 @@
+# .NET build files
+[Bb]in/
+[Oo]bj/
+artifacts/
+publish/
+TestResults/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# AI engine and model weights
+/engine/
+*.onnx
+*.npz
+*.traineddata
+*.safetensors
+*.pt
+*.pth
+.cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+*.pfx
+*.pem
+
+# OCR input and output
+/uploads/
+/samples/
+/output/
+/logs/
+*.log
+
+# Temporary files
+*.bak
+*.zip
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
